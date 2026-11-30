@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Unity\\Game Project\\REDLINE\\Red line\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9642E35C-FCB6-3C3A-3F01-46AB087E512E}|Assembly-CSharp.csproj|e:\\unity\\game project\\redline\\red line\\assets\\script\\interactabledoorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9642E35C-FCB6-3C3A-3F01-46AB087E512E}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\interactabledoorwindow.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9642E35C-FCB6-3C3A-3F01-46AB087E512E}|Assembly-CSharp.csproj|e:\\unity\\game project\\redline\\red line\\assets\\fps\\fpscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9642E35C-FCB6-3C3A-3F01-46AB087E512E}|Assembly-CSharp.csproj|solutionrelative:assets\\fps\\fpscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InteractableDoorWindow.cs",
+              "DocumentMoniker": "E:\\Unity\\Game Project\\REDLINE\\Red line\\Assets\\Script\\InteractableDoorWindow.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\InteractableDoorWindow.cs",
+              "ToolTip": "E:\\Unity\\Game Project\\REDLINE\\Red line\\Assets\\Script\\InteractableDoorWindow.cs",
+              "RelativeToolTip": "Assets\\Script\\InteractableDoorWindow.cs",
+              "ViewState": "AgIAAFABAAAAAAAAAAAcwCwAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-07T18:44:52.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FPSController.cs",
+              "DocumentMoniker": "E:\\Unity\\Game Project\\REDLINE\\Red line\\Assets\\FPS\\FPSController.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\FPSController.cs",
+              "ToolTip": "E:\\Unity\\Game Project\\REDLINE\\Red line\\Assets\\FPS\\FPSController.cs",
+              "RelativeToolTip": "Assets\\FPS\\FPSController.cs",
+              "ViewState": "AgIAAI4AAAAAAAAAAAAhwKoAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-06T17:48:25.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
