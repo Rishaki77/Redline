@@ -1,0 +1,4 @@
+{
+     "displayName": "Editor Deeplink",        
+     "description": "Create and consume Editor Deeplink to capture and restore a sample Editor tool state with the optional view state of the currently loaded .unity scene."
+}

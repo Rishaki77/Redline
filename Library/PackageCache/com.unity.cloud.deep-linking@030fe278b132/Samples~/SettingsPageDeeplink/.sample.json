@@ -1,0 +1,4 @@
+{
+     "displayName": "Settings Page Deeplink",
+     "description": "A custom Project Settings page with a Share button that creates an Editor deep link to reopen the page and restore an example boolean value on consume."
+}

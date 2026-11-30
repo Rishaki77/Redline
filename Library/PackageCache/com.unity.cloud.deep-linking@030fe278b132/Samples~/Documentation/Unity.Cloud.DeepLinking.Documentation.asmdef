@@ -1,0 +1,29 @@
+{
+    "name": "Unity.Cloud.DeepLinking.Documentation",
+    "rootNamespace": "Unity.Cloud.DeepLinking.Documentation",
+    "references": [
+        "GUID:498d02e03062b2649b108f31a9668c56",
+        "GUID:b344fc90df84f5a4f968af99d3b862a9",
+        "GUID:26fe9e7348f152c458454189f3bf7e25",
+        "GUID:42b383fa2a05c784daafe353be0a410b",
+        "GUID:ae052f549db434c89af6d304e7f1a8ed",
+        "GUID:73ee7612e773b45fe8fb2afaaa592cb3",
+        "GUID:234b356a69de64fa79f48940000c93ef",
+        "GUID:18a3ee135d24342f7ae628142b5114cb",
+        "GUID:f2f9fbb8654eff343bf4a94f2a688687",
+        "GUID:5c605a9c9e9b6421a8d175d64aaa4beb"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!UC_EXCLUDE_SAMPLES"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

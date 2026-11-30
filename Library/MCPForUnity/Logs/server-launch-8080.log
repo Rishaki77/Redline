@@ -1,0 +1,341 @@
+
+
++-----------------------------------------------------------------------------+
+|                                                                             |
+|                                                                             |
+|                        \u2584\u2580\u2580 \u2584\u2580\u2588 \u2588\u2580\u2580 \u2580\u2588\u2580 \u2588\u2580\u2584\u2580\u2588 \u2588\u2580\u2580 \u2588\u2580\u2588                        |
+|                        \u2588\u2580  \u2588\u2580\u2588 \u2584\u2584\u2588  \u2588  \u2588 \u2580 \u2588 \u2588\u2584\u2584 \u2588\u2580\u2580                        |
+|                                                                             |
+|                                                                             |
+|                                                                             |
+|                               FastMCP 3.4.11                                |
+|                            https://gofastmcp.com                            |
+|                                                                             |
+|                \U0001f5a5  Server:      mcp-for-unity-server, 3.4.11                 |
+|                \U0001f680 Deploy free: https://horizon.prefect.io                   |
+|                                                                             |
++-----------------------------------------------------------------------------+
++-----------------------------------------------------------------------------+
+|                         \U0001f389 Update available: 4.1.6                          |
+|                     Run: pip install --upgrade fastmcp                      |
++-----------------------------------------------------------------------------+
+
+
+[11/04/26 12:56:23] INFO     Starting MCP server               transport.py:361
+                             'mcp-for-unity-server' with                       
+                             transport 'http' on                               
+                             http://127.0.0.1:8080/mcp                         
+INFO:     Started server process [31676]
+INFO:     Waiting for application startup.
+2026-11-04 12:56:23,549 - mcp.server.streamable_http_manager - INFO - StreamableHTTP session manager started
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8080 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62478 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-11-04 12:56:24,336 - transport.plugin_hub - INFO - Plugin registered: Redline (5904055b0b3aac3b)
+2026-11-04 12:56:24,353 - transport.plugin_hub - INFO - Registered 36 tools for session 0698131e-5755-4df9-8b4f-023b87c8dd31
+2026-11-04 12:56:24,353 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+INFO:     127.0.0.1:65487 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:65487 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+2026-11-04 12:58:06,407 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: ceec2d11e26c457194264c5dd1689325
+INFO:     127.0.0.1:58646 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58647 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58646 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58647 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58647 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 12:58:32,566 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: fc3c525517844729adcf8ab840b6f288
+INFO:     127.0.0.1:58668 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58668 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58669 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:58669 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50930 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:50931 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50930 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 13:12:15,874 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 3d3b9c1a02b847209c54fe7cb5d92c2e
+INFO:     127.0.0.1:64628 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64629 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64628 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64727 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64727 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64749 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64749 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64749 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64799 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64799 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64799 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 13:28:21,716 - mcp.server.streamable_http_manager - INFO - Session ceec2d11e26c457194264c5dd1689325 idle timeout
+2026-11-04 13:28:21,716 - mcp.server.streamable_http - INFO - Terminating session: ceec2d11e26c457194264c5dd1689325
+INFO:     127.0.0.1:59946 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59946 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:59946 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53235 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53235 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53250 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53250 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 13:32:18,382 - mcp.server.streamable_http_manager - INFO - Session fc3c525517844729adcf8ab840b6f288 idle timeout
+2026-11-04 13:32:18,382 - mcp.server.streamable_http - INFO - Terminating session: fc3c525517844729adcf8ab840b6f288
+INFO:     127.0.0.1:53274 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53274 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:53274 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53280 - "POST /mcp HTTP/1.1" 200 OK
+2026-11-04 13:33:44,226 - transport.plugin_hub - INFO - Plugin session 0698131e-5755-4df9-8b4f-023b87c8dd31 disconnected (1005)
+INFO:     127.0.0.1:53300 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-11-04 13:34:06,531 - transport.plugin_hub - INFO - Plugin registered: Redline (5904055b0b3aac3b)
+2026-11-04 13:34:07,800 - transport.plugin_hub - INFO - Registered 36 tools for session 044050d6-a595-4697-90a9-fab1236851c5
+2026-11-04 13:34:07,802 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-11-04 13:34:07,803 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:53280 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53328 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:35:55] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:53328 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:35:56] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:53328 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:35:57] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:53332 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:36:03] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:59028 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:38:35] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:59030 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:38:42] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:59035 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:38:50] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:59039 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:38:56] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:54487 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:40:32] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:52424 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:40:39] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:64183 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:40:45] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:55080 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:40:51] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 13:58:50] DEBUG    Sending INFO to client: Processing context.py:1446
+                             find_in_file:                                     
+                             Assets/Scripts/Editor/GameLaunch.c                
+                             s                                                 
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+                    DEBUG    Sending INFO to client: Processing context.py:1446
+                             find_in_file:                                     
+                             Assets/Scripts/Combat/AutoFire.cs                 
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+                    DEBUG    Sending INFO to client: Processing context.py:1446
+                             find_in_file:                                     
+                             Assets/Scripts/Combat/SniperRifle.                
+                             cs                                                
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:57267 - "POST /mcp HTTP/1.1" 200 OK
+                    DEBUG    Sending INFO to client: Processing context.py:1446
+                             find_in_file:                                     
+                             Assets/Scripts/Combat/WeaponContro                
+                             ller.cs                                           
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:62341 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56755 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59826 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63583 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54658 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49755 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54986 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54927 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60887 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:08:03] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:50306 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:08:08] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:59340 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59340 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53745 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53745 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62469 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:11:55] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:52983 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:12:02] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:51132 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:12:08] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:56737 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:12:15] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:50716 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50555 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55549 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61718 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55640 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62366 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:15:09] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:50299 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:15:14] DEBUG    Sending INFO to client: Processing context.py:1446
+                             manage_script: read                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:58397 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:19:38] DEBUG    Sending INFO to client: Processing context.py:1446
+                             create_script:                                    
+                             Assets/FPS/PunchModifier.cs                       
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+2026-11-04 14:19:53,157 - transport.plugin_hub - INFO - Plugin session 044050d6-a595-4697-90a9-fab1236851c5 disconnected (1005)
+INFO:     127.0.0.1:58418 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-11-04 14:19:58,518 - transport.plugin_hub - INFO - Plugin registered: Redline (5904055b0b3aac3b)
+2026-11-04 14:19:59,420 - transport.plugin_hub - INFO - Registered 36 tools for session 22b82d5e-b293-4b69-b5c3-394ecc97729c
+2026-11-04 14:19:59,420 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-11-04 14:19:59,420 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:59650 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:20:48] DEBUG    Sending INFO to client: Processing context.py:1446
+                             script_apply_edits: FPSWeapon                     
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:49165 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64673 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:22:01] DEBUG    Sending INFO to client: Processing context.py:1446
+                             apply_text_edits:                                 
+                             Assets/Scripts/Lobby/ServerSession                
+                             .cs                                               
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:64687 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:22:34] DEBUG    Sending INFO to client: Processing context.py:1446
+                             apply_text_edits:                                 
+                             mcpforunity://path/Assets/Scripts/                
+                             Lobby/ServerSession.cs                            
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:64703 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:23:54] DEBUG    Sending INFO to client: Processing context.py:1446
+                             apply_text_edits:                                 
+                             file://Assets/Scripts/Lobby/Server                
+                             Session.cs                                        
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:64717 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64750 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64764 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64797 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64815 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64841 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64843 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57924 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57942 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57949 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57960 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:57960 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57960 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51046 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51046 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:51046 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51052 - "POST /mcp HTTP/1.1" 200 OK
+2026-11-04 14:48:49,457 - transport.plugin_hub - INFO - Plugin session 22b82d5e-b293-4b69-b5c3-394ecc97729c disconnected (1005)
+INFO:     127.0.0.1:51074 - "WebSocket /hub/plugin" [accepted]
+INFO:     connection open
+2026-11-04 14:48:57,582 - transport.plugin_hub - INFO - Plugin registered: Redline (5904055b0b3aac3b)
+2026-11-04 14:48:58,448 - transport.plugin_hub - INFO - Registered 36 tools for session b5e65cd4-4d38-4649-aed6-53d4311b0fa9
+2026-11-04 14:48:58,448 - transport.plugin_hub - INFO - Server-level tool visibility synced from Unity: enabled=[animation, asset_gen, core, docs, probuilder, profiling, scripting_ext, testing, ui, vfx], disabled=[], total_transforms=19, unity_start=9
+2026-11-04 14:48:58,448 - transport.plugin_hub - INFO - Sent tools/list_changed notification to 1 MCP session(s)
+INFO:     127.0.0.1:51052 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51082 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51091 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51093 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51115 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51117 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51128 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51130 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51146 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51148 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62889 - "POST /mcp HTTP/1.1" 200 OK
+[11/04/26 14:52:32] DEBUG    Sending INFO to client: Processing context.py:1446
+                             find_in_file: Assets                              
+                             (unity_instance=Redline@5904055b0b                
+                             3aac3b)                                           
+INFO:     127.0.0.1:62915 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62931 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61405 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:61405 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61405 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:61422 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61422 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:61422 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53802 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59308 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 15:03:20,261 - transport.plugin_hub - INFO - Plugin session b5e65cd4-4d38-4649-aed6-53d4311b0fa9 disconnected (1005)
+2026-11-04 16:55:03,983 - mcp.server.streamable_http_manager - INFO - Session 3d3b9c1a02b847209c54fe7cb5d92c2e idle timeout
+2026-11-04 16:55:04,044 - mcp.server.streamable_http - INFO - Terminating session: 3d3b9c1a02b847209c54fe7cb5d92c2e
+2026-11-04 17:05:48,536 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 8f700acfe2f34c8084ee381fe6d37097
+INFO:     127.0.0.1:54172 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54173 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54172 - "GET /mcp HTTP/1.1" 200 OK
+2026-11-04 17:05:49,112 - mcp.server.streamable_http_manager - INFO - Created new transport with session ID: 8e4230016d4446b48c3e71a1f389a50f
+INFO:     127.0.0.1:54176 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54177 - "POST /mcp HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:54176 - "GET /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54177 - "POST /mcp HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54177 - "POST /mcp HTTP/1.1" 202 Accepted
+2026-11-04 17:35:48,823 - mcp.server.streamable_http_manager - INFO - Session 8f700acfe2f34c8084ee381fe6d37097 idle timeout
+2026-11-04 17:35:48,823 - mcp.server.streamable_http - INFO - Terminating session: 8f700acfe2f34c8084ee381fe6d37097
+2026-11-04 17:36:04,467 - mcp.server.streamable_http_manager - INFO - Session 8e4230016d4446b48c3e71a1f389a50f idle timeout
+2026-11-04 17:36:04,467 - mcp.server.streamable_http - INFO - Terminating session: 8e4230016d4446b48c3e71a1f389a50f

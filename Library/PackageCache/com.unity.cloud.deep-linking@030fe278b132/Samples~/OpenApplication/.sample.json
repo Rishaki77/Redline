@@ -1,0 +1,4 @@
+{
+     "displayName": "Open Scene in Application",        
+     "description": "Use the ApplicationActivator to open a Unity Cloud Project in another application."
+}

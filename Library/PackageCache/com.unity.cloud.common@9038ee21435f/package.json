@@ -1,0 +1,28 @@
+{
+  "name": "com.unity.cloud.common",
+  "version": "1.8.0",
+  "displayName": "Unity Cloud Common",
+  "description": "Unity Cloud Common provides functionalities needed by the Unity Cloud SDKs.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.nuget.newtonsoft-json": "3.2.1",
+    "com.unity.modules.unitywebrequest": "1.0.0",
+    "com.unity.modules.imgui": "1.0.0"
+  },
+  "relatedPackages": {
+    "com.unity.cloud.common.tests": "1.8.0"
+  },
+  "_upm": {
+    "changelog": "### Added\n- New `Services/SSL Certificate` entry in the Player settings to activate certificate pinning policies in the runtime.\n- Static boolean `CertificatePinning.HasBuiltInManifest` to provide runtime information about the certificate pinning configuration built into the application.\n\n### Fixed\n- Fixed IL2CPP code stripping issue by adding preserve attributes to serializable types."
+  },
+  "upmCi": {
+    "footprint": "4646657ce0364c5452f4b00c8892d83db47ea801"
+  },
+  "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.cloud.common@1.8/manual/index.html",
+  "repository": {
+    "url": "https://github.cds.internal.unity3d.com/unity/digital-twins-sdk.git",
+    "type": "git",
+    "revision": "ae137ab453dc5256a98d8a24b14839e7f6cef243"
+  },
+  "_fingerprint": "9038ee21435ff590ca61120d967e16624157b3f9"
+}

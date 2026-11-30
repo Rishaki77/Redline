@@ -1,0 +1,21 @@
+{
+  "SharedAssetDependencies": [
+    "Shared"
+  ],
+  "SampleEntries": [
+    {
+      "Path": "SceneState"
+    },
+    {
+      "Path": "OpenApplication"
+    },
+    {
+      "Path": "EditorDeeplink"
+    }
+  ],
+  "PackageDependencies": {
+    "com.unity.cloud.identity": "1.0.0",
+    "com.unity.cloud.assets": "1.0.0"
+  }
+
+}

@@ -1,0 +1,48 @@
+{
+  "name": "com.unity.cloud.deep-linking",
+  "version": "1.3.0",
+  "displayName": "Unity Deep Linking",
+  "description": "Unity Deep Linking provides features that allows application to use URI to link to internal resources.",
+  "unity": "2022.3",
+  "dependencies": {
+    "com.unity.cloud.common": "1.8.0"
+  },
+  "relatedPackages": {
+    "com.unity.cloud.deep-linking.tests": "1.3.0"
+  },
+  "_upm": {
+    "changelog": "### Added\n- `EditorSettingsQueryUtility` — consume-side handler that opens a Project Settings panel via `SettingsService.OpenProjectSettings` when an incoming Editor deep link carries the `Editor settings path` query argument (e.g. `Project/Services/Diagnostics`). Producer is the Unity Cloud dashboard; the SDK does not generate Settings deep links from the Editor.\n- Support for Unity LTS `6000.0.74f1+` via a new `UC_DEEPLINKING_HAS_DEEPLINK_ATTRIBUTE` versionDefine in the Editor asmdef. `EditorDeeplink` is backported to that LTS patch, so the `[DeeplinkHandler]` attribute is now applied on `[6000.0.74, 6000.1) || [6000.3, )`. Unity `6000.1.x` and `6000.2.x` remain unsupported (no engine-side backport on those branches).\n\n### Changed\n- Replaced the `#if UNITY_6000_3_OR_NEWER` guard around `[DeeplinkHandler]` in `EditorAssetDeeplinkHandler.HandleDeepLink` with `#if UC_DEEPLINKING_HAS_DEEPLINK_ATTRIBUTE`, defined by the Editor asmdef `versionDefines`."
+  },
+  "upmCi": {
+    "footprint": "5e76a3f09066f26786b46ec040c60d5f6c28b93b"
+  },
+  "documentationUrl": "https://docs.unity3d.com/Packages/com.unity.cloud.deep-linking@1.3/manual/index.html",
+  "repository": {
+    "url": "https://github.cds.internal.unity3d.com/unity/digital-twins-sdk.git",
+    "type": "git",
+    "revision": "460b58bf9d5b6ec65885618d5520aa32e087bfe3"
+  },
+  "samples": [
+    {
+      "displayName": "Editor Deeplink",
+      "description": "Create and consume Editor Deeplink to capture and restore a sample Editor tool state with the optional view state of the currently loaded .unity scene.",
+      "path": "Samples~/EditorDeeplink"
+    },
+    {
+      "displayName": "Open Scene in Application",
+      "description": "Use the ApplicationActivator to open a Unity Cloud Project in another application.",
+      "path": "Samples~/OpenApplication"
+    },
+    {
+      "displayName": "Scene state",
+      "description": "A scene that demonstrates how to create and consume a link from a scene with custom controller data.",
+      "path": "Samples~/SceneState"
+    },
+    {
+      "displayName": "Settings Page Deeplink",
+      "description": "A custom Project Settings page with a Share button that creates an Editor deep link to reopen the page and restore an example boolean value on consume.",
+      "path": "Samples~/SettingsPageDeeplink"
+    }
+  ],
+  "_fingerprint": "030fe278b132e1ea2219f9cda94d67e122bafc16"
+}

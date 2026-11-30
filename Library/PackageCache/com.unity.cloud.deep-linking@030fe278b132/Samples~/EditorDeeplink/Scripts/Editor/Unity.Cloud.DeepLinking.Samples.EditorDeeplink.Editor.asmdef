@@ -1,0 +1,43 @@
+{
+    "name": "Unity.Cloud.DeepLinking.Samples.EditorDeeplink.Editor",
+    "rootNamespace": "Unity.Cloud.DeepLinking.Samples.EditorDeeplink.Editor",
+    "references": [
+        "GUID:26fe9e7348f152c458454189f3bf7e25",
+        "GUID:8d400ec0cc42d8e46a4a0d30c7e8e55f",
+        "GUID:498d02e03062b2649b108f31a9668c56",
+        "GUID:5c4a8f2e9d1b4e6a8c0d2e4f6a8b0c12",
+        "GUID:b344fc90df84f5a4f968af99d3b862a9",
+        "GUID:ae052f549db434c89af6d304e7f1a8ed",
+        "GUID:73ee7612e773b45fe8fb2afaaa592cb3"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!UC_EXCLUDE_SAMPLES",
+        "UC_DEEPLINKING_EDITOR_UNITY_6000_0_OR_NEWER"
+    ],
+    "versionDefines": [
+        {
+            "name": "Unity",
+            "expression": "6000.0",
+            "define": "UC_DEEPLINKING_EDITOR_UNITY_6000_0_OR_NEWER"
+        },
+        {
+            "name": "Unity",
+            "expression": "[6000.0.74,6000.1)",
+            "define": "UC_DEEPLINKING_HAS_DEEPLINK_ATTRIBUTE"
+        },
+        {
+            "name": "Unity",
+            "expression": "6000.3",
+            "define": "UC_DEEPLINKING_HAS_DEEPLINK_ATTRIBUTE"
+        }
+    ],
+    "noEngineReferences": false
+}

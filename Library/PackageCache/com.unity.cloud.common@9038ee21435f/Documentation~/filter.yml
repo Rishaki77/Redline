@@ -1,0 +1,13 @@
+apiRules:
+    - exclude:
+          uidRegex: Tests$
+          type: Namespace
+    - exclude:
+          uidRegex: Tests.Editor$
+          type: Namespace
+    - exclude:
+          uidRegex: Documentation$
+          type: Namespace
+    - exclude:
+          uidRegex: Documentation.*$
+          type: Namespace
