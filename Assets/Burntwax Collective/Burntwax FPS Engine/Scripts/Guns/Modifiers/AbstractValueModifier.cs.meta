@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 70c7c983d912dc947b5b64d20f047fac
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Scripts/Guns/Modifiers/AbstractValueModifier.cs
+  uploadId: 950778

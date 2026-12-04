@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 20565e786418cc84ab0d17f5a9950efa
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 13400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Physics Materials/Wall.physicMaterial
+  uploadId: 950778

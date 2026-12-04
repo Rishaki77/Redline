@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08609ed896c7476f894d80ec397d9f8b, type: 3}
+  m_Name: Enemy Item - Ammo
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySummonItemProfile
+  summonPrefab: {fileID: 8421542466134062802, guid: 1d612d140ac6dcd4caff7e94f6700263,
+    type: 3}
+  summonOnDeath: 0
+  summonCount: 1
+  spawnOffset: {x: 0, y: 0.25, z: 0}
+  ammoAmountOnLoot: 30
+  addItemToInventoryOnLoot: 0
+  itemId: 
+  displayName: Ammo Supply
+  icon: {fileID: 0}
+  itemQuantity: 1

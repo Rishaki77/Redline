@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 4a9e30b6f7623b24abc80a1f39488b55
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Scripts/Guns/Bullet/Bullet.cs
+  uploadId: 950778

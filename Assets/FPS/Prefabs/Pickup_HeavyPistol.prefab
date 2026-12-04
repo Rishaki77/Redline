@@ -85,6 +85,7 @@ MeshRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
 --- !u!114 &2181042477781995115
 MonoBehaviour:
@@ -144,6 +145,7 @@ MonoBehaviour:
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
+  m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
   m_lineSpacingMax: 0
@@ -263,7 +265,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: af4f170596212f74c9b4dbdfc348b297, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PickupWeapon
-  weaponPrefab: {fileID: 2922719611733690123, guid: 6ed5b458a5749f64d9340bd07607ab05, type: 3}
+  weaponPrefab: {fileID: 2922719611733690123, guid: 6ed5b458a5749f64d9340bd07607ab05,
+    type: 3}
   displayName: Heavy Pistol
   destroyOnPickup: 1
   worldLabel: {fileID: 0}
@@ -355,4 +358,5 @@ MeshRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
+  m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: d0cb04a12658f2e449df16552c301875
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Prefabs/Environment/Pickups
+    and Consumables/Gun Pickups/SMG Pickup.prefab
+  uploadId: 950778

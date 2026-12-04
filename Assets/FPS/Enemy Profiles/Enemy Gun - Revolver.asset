@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 063f90f6a1784f62ac3c986bd386d37e, type: 3}
+  m_Name: Enemy Gun - Revolver
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyGunProfile
+  gunName: Revolver
+  weaponPrefab: {fileID: 1737275645722749112, guid: 7e18f96275583ef4baaf3db3a4e92429,
+    type: 3}
+  rangedRange: 22
+  fireInterval: 0.8
+  damage: 32
+  magazineSize: 6
+  reloadTime: 2.2
+  gunshotVariants:
+  - {fileID: 8300000, guid: 99348524f0ef5b3469b6d1976f17370c, type: 3}
+  - {fileID: 8300000, guid: 0910b552636052c42a5d5fb6d168dc27, type: 3}
+  - {fileID: 8300000, guid: 8115c336b0fa59f41b1cb0af599a2271, type: 3}
+  tailClips:
+  - {fileID: 8300000, guid: cfbfd56219291e849a6a163cb5fc3004, type: 3}
+  - {fileID: 8300000, guid: d22916c763b7929458cfdf209d67f0be, type: 3}
+  tailVolume: 0.55
+  tailDelay: 0.12
+  reloadSequenceClips:
+  - {fileID: 8300000, guid: 3de7713f7dd4a144fb85bdf1efdc1ead, type: 3}
+  - {fileID: 8300000, guid: 6e95c1f9872c66348afdabf419de6f7a, type: 3}
+  - {fileID: 8300000, guid: d715b7c425963954b8732277063971ee, type: 3}
+  - {fileID: 8300000, guid: 8a6916b0948e95a458df68134a4ec9ae, type: 3}
+  - {fileID: 8300000, guid: 0691163014aba1549afecc26fec14ab4, type: 3}

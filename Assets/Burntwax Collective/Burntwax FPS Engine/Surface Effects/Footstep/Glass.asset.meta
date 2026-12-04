@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fc7ffd7940886fc4e87ca253b027b7bf
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Surface Effects/Footstep/Glass.asset
+  uploadId: 950778

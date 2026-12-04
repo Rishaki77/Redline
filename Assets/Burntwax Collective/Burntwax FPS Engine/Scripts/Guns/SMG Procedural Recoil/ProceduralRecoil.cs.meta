@@ -1,0 +1,19 @@
+fileFormatVersion: 2
+guid: 7c86323a228e02a4b82e1efaea6bda62
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Scripts/Guns/SMG Procedural
+    Recoil/ProceduralRecoil.cs
+  uploadId: 950778

@@ -5,7 +5,7 @@ using UnityEngine;
 ///
 /// Usage:
 ///   Call <see cref="Spawn"/> from a weapon/attacker. If no prefab is supplied,
-///   a glowing sphere is generated at runtime (MeshFilter + MeshRenderer + SphereCollider).
+///   an invisible physical projectile is generated at runtime (SphereCollider + Rigidbody).
 ///
 /// Damage model:
 ///   • Hits any <see cref="IDamageable"/> on the collided object.
@@ -21,7 +21,7 @@ public class FPSProjectile : MonoBehaviour
     [Tooltip("Damage applied to the first IDamageable hit.")]
     [SerializeField] private float damage = 20f;
     [Tooltip("Speed in meters per second (overrides any velocity set before Start).")]
-    [SerializeField] private float speed = 25f;
+    [SerializeField] private float speed = 60f;
     [Tooltip("Seconds before the projectile self-destructs without hitting anything.")]
     [SerializeField] private float lifetime = 3f;
     [Tooltip("Layers this projectile can collide with and damage.")]
@@ -37,13 +37,14 @@ public class FPSProjectile : MonoBehaviour
 
     // ── Private ──────────────────────────────────────────────────────────────
     private Rigidbody _rb;
+    private TrailRenderer _trailRenderer;
     private bool _launched;
     private bool _destroyed;
 
     // ── Factory ──────────────────────────────────────────────────────────────
     /// <summary>
     /// Spawns a projectile from <paramref name="origin"/> flying toward <paramref name="direction"/>.
-    /// Uses <paramref name="prefab"/> when provided, otherwise builds a glowing sphere at runtime.
+    /// Uses <paramref name="prefab"/> when provided, otherwise builds an invisible physical projectile.
     /// </summary>
     public static FPSProjectile Spawn(
         Transform owner,
@@ -73,6 +74,7 @@ public class FPSProjectile : MonoBehaviour
 
         FPSProjectile proj = go.GetComponent<FPSProjectile>();
         if (proj == null) proj = go.AddComponent<FPSProjectile>();
+        proj.EnsureTrailRenderer();
 
         proj.owner     = owner;
         proj.damage    = damage;
@@ -91,13 +93,15 @@ public class FPSProjectile : MonoBehaviour
         rb.linearVelocity = direction.normalized * speed;
         rb.angularVelocity = Vector3.zero;
 
-        // Friendly fire protection: if shooter is an enemy, ignore collision with all other enemies
-        if (owner != null && owner.GetComponentInParent<FPSEnemy>() != null)
+        // Ignore collision with same-faction enemies; opposite factions can fight.
+        FPSEnemy shooter = owner != null ? owner.GetComponentInParent<FPSEnemy>() : null;
+        if (shooter != null)
         {
             Collider[] myCols = go.GetComponentsInChildren<Collider>();
             FPSEnemy[] allEnemies = Object.FindObjectsByType<FPSEnemy>(FindObjectsSortMode.None);
             for (int i = 0; i < allEnemies.Length; i++)
             {
+                if (allEnemies[i] == shooter || allEnemies[i].IsHostile != shooter.IsHostile) continue;
                 Collider[] enemyCols = allEnemies[i].GetComponentsInChildren<Collider>();
                 for (int m = 0; m < myCols.Length; m++)
                 {
@@ -125,23 +129,72 @@ public class FPSProjectile : MonoBehaviour
         GameObject go = new GameObject("Projectile");
         go.transform.position = origin;
 
-        Mesh mesh = Resources.GetBuiltinResource<Mesh>("Sphere.fbx");
-        var mf = go.AddComponent<MeshFilter>();
-        var mr = go.AddComponent<MeshRenderer>();
-        mf.sharedMesh = mesh;
+        var col = go.AddComponent<SphereCollider>();
+        col.radius = 0.08f;
+        return go;
+    }
 
-        Material mat = new Material(Shader.Find("Universal Render Pipeline/Lit"));
-        if (mat != null)
+    private void EnsureTrailRenderer()
+    {
+        if (_trailRenderer == null)
         {
-            mat.SetColor("_BaseColor", new Color(1f, 0.45f, 0.1f));
-            mat.SetColor("_EmissionColor", new Color(1.6f, 0.55f, 0.1f));
-            mr.sharedMaterial = mat;
+            TrailRenderer[] existingTrails = GetComponentsInChildren<TrailRenderer>(true);
+            for (int i = 0; i < existingTrails.Length; i++)
+            {
+                if (existingTrails[i].transform != transform)
+                {
+                    _trailRenderer = existingTrails[i];
+                    break;
+                }
+            }
         }
 
-        var col = go.AddComponent<SphereCollider>();
-        col.radius = 0.12f;
+        if (_trailRenderer == null)
+        {
+            GameObject trailObject = new GameObject("BulletTrail");
+            trailObject.transform.SetParent(transform, false);
+            _trailRenderer = trailObject.AddComponent<TrailRenderer>();
+        }
 
-        return go;
+        _trailRenderer.time = 0.18f;
+        _trailRenderer.minVertexDistance = 0.015f;
+        _trailRenderer.widthCurve = new AnimationCurve(
+            new Keyframe(0f, 0.045f),
+            new Keyframe(1f, 0.004f));
+        _trailRenderer.colorGradient = CreateTrailGradient();
+        if (FPSBulletTrail.SharedMaterial != null)
+            _trailRenderer.sharedMaterial = FPSBulletTrail.SharedMaterial;
+        _trailRenderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
+        _trailRenderer.receiveShadows = false;
+        _trailRenderer.emitting = true;
+        _trailRenderer.Clear();
+    }
+
+    private static Gradient CreateTrailGradient()
+    {
+        Gradient gradient = new Gradient();
+        gradient.SetKeys(
+            new[]
+            {
+                new GradientColorKey(new Color(1f, 0.9f, 0.35f), 0f),
+                new GradientColorKey(new Color(1f, 0.24f, 0.035f), 1f)
+            },
+            new[]
+            {
+                new GradientAlphaKey(0.95f, 0f),
+                new GradientAlphaKey(0.35f, 1f)
+            });
+        return gradient;
+    }
+
+    private void OnDestroy()
+    {
+        if (_trailRenderer == null || _trailRenderer.transform == transform) return;
+
+        Transform trailTransform = _trailRenderer.transform;
+        trailTransform.SetParent(null, true);
+        _trailRenderer.emitting = false;
+        Destroy(trailTransform.gameObject, _trailRenderer.time + 0.02f);
     }
 
     // ── Runtime ──────────────────────────────────────────────────────────────
@@ -161,7 +214,7 @@ public class FPSProjectile : MonoBehaviour
     private void OnTriggerEnter(Collider other)
     {
         if (_destroyed) return;
-        if (other.isTrigger) return;
+        if (other.isTrigger && other.GetComponentInParent<FPSHeadshotHitbox>() == null) return;
         if (IsOwner(other.transform) || IsFriendlyFire(other.transform)) return;
         RegisterDamage(other.transform);
     }
@@ -201,11 +254,12 @@ public class FPSProjectile : MonoBehaviour
     {
         if (owner == null || t == null) return false;
 
-        // Enemy shooter: never damage fellow enemies
-        if (owner.GetComponentInParent<FPSEnemy>() != null)
+        // NPC shooter: prevent same-faction damage while allowing opposing NPC factions to fight.
+        FPSEnemy shooter = owner.GetComponentInParent<FPSEnemy>();
+        if (shooter != null)
         {
-            if (t.GetComponentInParent<FPSEnemy>() != null)
-                return true;
+            FPSEnemy targetEnemy = t.GetComponentInParent<FPSEnemy>();
+            if (targetEnemy != null && targetEnemy.IsHostile == shooter.IsHostile) return true;
         }
 
         // Player shooter: never damage player
@@ -230,7 +284,30 @@ public class FPSProjectile : MonoBehaviour
         Vector3 point = hitPoint ?? (hitTransform.position + transform.position) * 0.5f;
         Vector3 dir   = normal  ?? (point - transform.position).normalized;
 
-        target?.TakeDamage(damage, point, dir);
+        float finalDamage = damage;
+        FPSHeadshotHitbox headshot = hitTransform.GetComponentInParent<FPSHeadshotHitbox>();
+        if (headshot != null) finalDamage *= headshot.DamageMultiplier;
+        else if (hitTransform.GetComponentInParent<FPSEnemy>() is FPSEnemy enemy)
+            finalDamage *= enemy.GetDamageMultiplierAt(point);
+
+        PlayerCover cover = hitTransform.GetComponentInParent<PlayerCover>();
+        if (cover != null && cover.IsDuckedInCover)
+        {
+            finalDamage *= cover.DuckDamageMultiplier;
+        }
+
+        if (target != null)
+        {
+            target.TakeDamage(finalDamage, point, dir);
+        }
+        else
+        {
+            Burntwax.PlayerHealth bwPlayer = hitTransform.GetComponentInParent<Burntwax.PlayerHealth>();
+            if (bwPlayer != null)
+            {
+                bwPlayer.TakeDamage(finalDamage);
+            }
+        }
 
         if (impactEffectPrefab != null)
         {

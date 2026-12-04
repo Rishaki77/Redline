@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d619f167ed24280bac1db0563e5a8ba, type: 3}
+  m_Name: NPC Loadout - SMG Guard
+  m_EditorClassIdentifier: Assembly-CSharp::NPCLoadoutProfile
+  gun: {fileID: 11400000, guid: e057ba0d93f674f4c90ee85540cb9cbd, type: 2}
+  summonItem: {fileID: 11400000, guid: 455007979ff6d6a4f975d36fb087fd47, type: 2}
+  behavior: {fileID: 11400000, guid: 36e6b76fef704a5996f4bcfd3359e49b, type: 2}

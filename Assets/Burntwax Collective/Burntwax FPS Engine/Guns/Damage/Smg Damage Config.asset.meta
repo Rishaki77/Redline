@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 4daebe8914164dd47bf25b19ec41309f
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Guns/Damage/Smg Damage
+    Config.asset
+  uploadId: 950778

@@ -2,7 +2,8 @@ using UnityEngine;
 using UnityEngine.InputSystem;
 
 /// <summary>
-/// FPS Interactor — attaches to the Player root (same as FPSController).
+/// FPS Interactor — attaches to the Player root. Uses FPSController when present,
+/// or a configured/child camera for other player controller systems.
 ///
 /// Setup:
 ///   1. Add to the same GameObject as FPSController.
@@ -10,7 +11,6 @@ using UnityEngine.InputSystem;
 ///   3. Optionally tweak interactRange and interactLayers.
 ///   4. Wire up FPSInventoryUI reference so the prompt text updates.
 /// </summary>
-[RequireComponent(typeof(FPSController))]
 public class FPSInteractor : MonoBehaviour
 {
     // ── Inspector ─────────────────────────────────────────────────────────────
@@ -23,6 +23,7 @@ public class FPSInteractor : MonoBehaviour
 
     [Header("References")]
     [SerializeField] private FPSInventoryUI inventoryUI;   // assign in Inspector
+    [SerializeField] private Camera interactionCamera;
 
     // ── Private ───────────────────────────────────────────────────────────────
     private FPSController  _controller;
@@ -43,26 +44,45 @@ public class FPSInteractor : MonoBehaviour
     private void Awake()
     {
         _controller = GetComponent<FPSController>();
+        if (interactionCamera == null && _controller != null)
+            interactionCamera = _controller.PlayerCamera;
+        if (interactionCamera == null)
+            interactionCamera = GetComponentInChildren<Camera>();
+        if (interactionCamera == null)
+            interactionCamera = Camera.main;
 
-        var map       = inputActions.FindActionMap("Player", throwIfNotFound: true);
-        _interactAction = map.FindAction("Interact", throwIfNotFound: true);
+        if (inputActions != null)
+        {
+            var map = inputActions.FindActionMap("Player", throwIfNotFound: false);
+            _interactAction = map?.FindAction("Interact", throwIfNotFound: false);
+        }
     }
 
     private void OnEnable()
     {
-        _interactAction.Enable();
-        _interactAction.performed += OnInteract;
+        if (_interactAction != null)
+        {
+            _interactAction.Enable();
+            _interactAction.performed += OnInteract;
+        }
     }
 
     private void OnDisable()
     {
-        _interactAction.performed -= OnInteract;
-        _interactAction.Disable();
+        if (_interactAction != null)
+        {
+            _interactAction.performed -= OnInteract;
+            _interactAction.Disable();
+        }
     }
 
     private void Update()
     {
         ScanForInteractable();
+
+        // Keep the legacy [E] interaction usable when no InputActionAsset is assigned.
+        if (_interactAction == null && Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame)
+            _interactConsumed = true;
 
         if (_interactConsumed)
         {
@@ -77,7 +97,8 @@ public class FPSInteractor : MonoBehaviour
     // ── Scan ──────────────────────────────────────────────────────────────────
     private void ScanForInteractable()
     {
-        Camera cam = _controller.PlayerCamera;
+        Camera cam = interactionCamera;
+        if (cam == null) return;
         Ray    ray = new Ray(cam.transform.position, cam.transform.forward);
 
         IInteractable found = null;
@@ -142,9 +163,7 @@ public class FPSInteractor : MonoBehaviour
 #if UNITY_EDITOR
     private void OnDrawGizmosSelected()
     {
-        Camera cam = _controller != null && _controller.PlayerCamera != null
-            ? _controller.PlayerCamera
-            : GetComponentInChildren<Camera>();
+        Camera cam = interactionCamera != null ? interactionCamera : GetComponentInChildren<Camera>();
 
         if (cam == null) return;
 

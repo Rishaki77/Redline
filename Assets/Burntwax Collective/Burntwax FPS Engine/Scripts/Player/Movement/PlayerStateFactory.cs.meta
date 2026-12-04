@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: c20b654ce3e8f4046a6f5ef9122c576a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Scripts/Player/Movement/PlayerStateFactory.cs
+  uploadId: 950778

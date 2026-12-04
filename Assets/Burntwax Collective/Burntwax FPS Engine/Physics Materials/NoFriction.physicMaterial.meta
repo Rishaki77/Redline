@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1819ec87dbeb2fc4c8cc8510cad360b3
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 13400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Physics Materials/NoFriction.physicMaterial
+  uploadId: 950778

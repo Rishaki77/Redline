@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: e150c297e703ee54183de9acfcbd0c89
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Guns/CamRecoil/SMG Recoil
+    Noise.asset
+  uploadId: 950778

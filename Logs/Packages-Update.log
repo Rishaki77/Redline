@@ -58,3 +58,39 @@ The following packages were updated:
   com.unity.render-pipelines.universal from version 17.2.0 to 17.3.0
   com.unity.timeline from version 1.8.9 to 1.8.13
   com.unity.visualscripting from version 1.9.7 to 1.9.12
+
+=== Thu Dec  3 11:13:32 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.cinemachine from version 2.10.5 to 2.10.7
+  com.unity.inputsystem from version 1.18.0 to 1.20.0
+
+=== Thu Dec  3 11:13:32 2026
+
+Packages were changed.
+Update Mode: mergeDefaultDependencies
+
+The following packages were added:
+  com.unity.animation.rigging@1.4.1
+
+=== Thu Dec  3 11:17:21 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.cinemachine from version 2.10.5 to 2.10.7
+  com.unity.inputsystem from version 1.18.0 to 1.20.0
+
+=== Fri Dec  4 21:21:20 2026
+
+Packages were changed.
+Update Mode: updateDependencies
+
+The following packages were updated:
+  com.unity.cinemachine from version 2.10.1 to 2.10.7
+The following packages were removed:
+  com.unity.textmeshpro@3.0.9

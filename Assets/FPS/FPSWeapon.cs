@@ -24,6 +24,8 @@ public class FPSWeapon : MonoBehaviour
     [SerializeField] private float  reloadTime       = 2.0f;
     [SerializeField] private int    magazineSize     = 30;
     [SerializeField] private int    maxReserveAmmo   = 150;
+    [Tooltip("Shared with enemy gun profiles to keep the same weapon stats and sounds.")]
+    [SerializeField] private EnemyGunProfile sharedWeaponSettings;
 
     [Header("Spread / Recoil")]
     [SerializeField] private float baseSpread        = 0.01f;   // base inaccuracy
@@ -80,6 +82,11 @@ public class FPSWeapon : MonoBehaviour
     [SerializeField] private AudioClip       reloadClip;
     [SerializeField] private AudioClip       emptyClip;
     [SerializeField] private AudioClip       drawClip;
+    [SerializeField] private AudioClip[]     fireClips;
+    [SerializeField] private AudioClip[]     shotTailClips;
+    [SerializeField, Range(0f, 1f)] private float shotTailVolume = 0.55f;
+    [SerializeField, Min(0f)] private float shotTailDelay = 0.12f;
+    [SerializeField] private AudioClip[] reloadSequenceClips;
 
     [Header("Bullet Hole")]
     [SerializeField] private float bulletHoleLifetime = 10f;
@@ -133,6 +140,7 @@ public class FPSWeapon : MonoBehaviour
     // ── Unity Lifecycle ──────────────────────────────────────────────────────
     private void Awake()
     {
+        ApplySharedWeaponSettings();
         _currentAmmo   = magazineSize;
         _reserveAmmo   = maxReserveAmmo;
         _fpsController = GetComponentInParent<FPSController>();
@@ -153,6 +161,25 @@ public class FPSWeapon : MonoBehaviour
         // Resolve action from asset
         var map    = inputActions.FindActionMap("Player", throwIfNotFound: true);
         _attackAction = map.FindAction("Attack", throwIfNotFound: true);
+    }
+
+    private void ApplySharedWeaponSettings()
+    {
+        if (sharedWeaponSettings == null) return;
+        weaponName = sharedWeaponSettings.gunName;
+        damage = sharedWeaponSettings.damage;
+        range = sharedWeaponSettings.rangedRange;
+        fireRate = sharedWeaponSettings.fireInterval;
+        isAutomatic = sharedWeaponSettings.isAutomatic;
+        reloadTime = sharedWeaponSettings.reloadTime;
+        magazineSize = sharedWeaponSettings.magazineSize;
+        maxReserveAmmo = sharedWeaponSettings.maxReserveAmmo;
+        baseSpread = sharedWeaponSettings.baseSpread;
+        fireClips = sharedWeaponSettings.gunshotVariants;
+        shotTailClips = sharedWeaponSettings.tailClips;
+        shotTailVolume = sharedWeaponSettings.tailVolume;
+        shotTailDelay = sharedWeaponSettings.tailDelay;
+        reloadSequenceClips = sharedWeaponSettings.reloadSequenceClips;
     }
 
     private void OnEnable()
@@ -266,7 +293,12 @@ public class FPSWeapon : MonoBehaviour
 
         // Effects
         PlayAnimation("Fire");
-        PlaySound(fireClip);
+        AudioClip shotClip = fireClips != null && fireClips.Length > 0
+            ? fireClips[Random.Range(0, fireClips.Length)]
+            : fireClip;
+        PlaySound(shotClip);
+        if (shotTailClips != null && shotTailClips.Length > 0)
+            StartCoroutine(PlayShotTail());
         if (muzzleFlashFX) muzzleFlashFX.Play();
 
         // Apply recoil
@@ -276,10 +308,15 @@ public class FPSWeapon : MonoBehaviour
         Vector3 spread = CalculateSpread();
         Ray ray = new Ray(playerCamera.transform.position, playerCamera.transform.forward + spread);
 
+        Vector3 trailStart = muzzlePoint != null ? muzzlePoint.position : playerCamera.transform.position;
+        Vector3 trailEnd = trailStart + ray.direction.normalized * range;
         if (Physics.Raycast(ray, out RaycastHit hit, range))
         {
             OnHit(hit);
+            trailEnd = hit.point;
         }
+
+        FPSBulletTrail.SpawnHitscan(trailStart, trailEnd);
     }
 
     private Vector3 CalculateSpread()
@@ -308,7 +345,13 @@ public class FPSWeapon : MonoBehaviour
 
         // Damage
         IDamageable damageable = hit.collider.GetComponentInParent<IDamageable>();
-        damageable?.TakeDamage(damage, hit.point, hit.normal);
+        FPSHeadshotHitbox headshot = hit.collider.GetComponentInParent<FPSHeadshotHitbox>();
+        if (headshot != null)
+            headshot.ApplyDamage(damage, hit.point, hit.normal);
+        else if (hit.collider.GetComponentInParent<FPSEnemy>() is FPSEnemy enemy)
+            enemy.TakeDamage(damage * enemy.GetDamageMultiplierAt(hit.point), hit.point, hit.normal);
+        else
+            damageable?.TakeDamage(damage, hit.point, hit.normal);
 
         // Rigidbody push
         Rigidbody rb = hit.collider.attachedRigidbody;
@@ -423,7 +466,10 @@ public class FPSWeapon : MonoBehaviour
     {
         _isReloading = true;
         PlayAnimation("Reload");
-        PlaySound(reloadClip);
+        if (reloadSequenceClips == null || reloadSequenceClips.Length == 0)
+            PlaySound(reloadClip);
+        else
+            StartCoroutine(PlayReloadSequence());
 
         yield return new WaitForSeconds(reloadTime);
 
@@ -437,6 +483,24 @@ public class FPSWeapon : MonoBehaviour
         _isReloading = false;
         PlayAnimation("Idle");
         OnAmmoChanged?.Invoke();
+    }
+
+    private IEnumerator PlayShotTail()
+    {
+        yield return new WaitForSeconds(shotTailDelay);
+        if (audioSource == null || shotTailClips == null || shotTailClips.Length == 0) yield break;
+        AudioClip clip = shotTailClips[Random.Range(0, shotTailClips.Length)];
+        if (clip != null) audioSource.PlayOneShot(clip, shotTailVolume);
+    }
+
+    private IEnumerator PlayReloadSequence()
+    {
+        foreach (AudioClip clip in reloadSequenceClips)
+        {
+            if (clip == null) continue;
+            PlaySound(clip);
+            yield return new WaitForSeconds(clip.length);
+        }
     }
 
     /// <summary>Add rounds to reserve (e.g. from pickup).</summary>

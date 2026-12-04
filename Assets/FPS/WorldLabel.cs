@@ -24,20 +24,31 @@ public class WorldLabel : MonoBehaviour
     private TextMeshPro _tmp;
     private Transform   _cam;
     private Vector3     _baseLocalPos;
+    private FPSEnemy    _enemyHealth;
+    private Color       _baseColor;
+    private string      _lastEnemyHealthLabel;
 
     // ── Unity Lifecycle ───────────────────────────────────────────────────────
     private void Awake()
     {
         _tmp          = GetComponent<TextMeshPro>();
         _baseLocalPos = transform.localPosition;
+        _baseColor    = _tmp.color;
     }
 
     private void Start()
     {
+        BindEnemyHealth();
         // Find main camera — works with FPSController camera
         Camera mainCam = Camera.main;
         if (mainCam != null)
             _cam = mainCam.transform;
+    }
+
+    private void OnEnable()
+    {
+        if (_enemyHealth != null && _enemyHealth.OnDamaged != null)
+            _enemyHealth.OnDamaged.AddListener(OnEnemyDamaged);
     }
 
     private void Update()
@@ -64,7 +75,9 @@ public class WorldLabel : MonoBehaviour
 
         // Fade near edges of range (optional alpha fade)
         float alpha = Mathf.InverseLerp(visibleRange, visibleRange * 0.5f, dist);
-        Color c = _tmp.color;
+        Color c = _enemyHealth != null
+            ? Color.Lerp(new Color(1f, 0.2f, 0.15f), new Color(0.3f, 1f, 0.35f), _enemyHealth.HealthFraction)
+            : _baseColor;
         c.a = alpha;
         _tmp.color = c;
     }
@@ -72,4 +85,41 @@ public class WorldLabel : MonoBehaviour
     // ── Public API ────────────────────────────────────────────────────────────
     /// <summary>Change the displayed text from code.</summary>
     public void SetLabel(string text) => _tmp.text = text;
+
+    private void OnDisable()
+    {
+        if (_enemyHealth != null && _enemyHealth.OnDamaged != null)
+            _enemyHealth.OnDamaged.RemoveListener(OnEnemyDamaged);
+    }
+
+    private void BindEnemyHealth()
+    {
+        _enemyHealth = GetComponentInParent<FPSEnemy>();
+        if (_enemyHealth == null) return;
+
+        if (_enemyHealth.OnDamaged != null)
+            _enemyHealth.OnDamaged.AddListener(OnEnemyDamaged);
+        RefreshEnemyHealthLabel();
+    }
+
+    private void OnEnemyDamaged(float damage)
+    {
+        RefreshEnemyHealthLabel();
+    }
+
+    private void RefreshEnemyHealthLabel()
+    {
+        if (_enemyHealth == null || _tmp == null) return;
+
+        const int segmentCount = 10;
+        float fraction = _enemyHealth.HealthFraction;
+        int filledSegments = Mathf.RoundToInt(fraction * segmentCount);
+        string bar = new string('#', filledSegments) + new string('-', segmentCount - filledSegments);
+        string role = _enemyHealth.IsHostile ? "ENEMY" : "ALLY";
+        string label = $"{role}\n{Mathf.CeilToInt(_enemyHealth.CurrentHealth)} / {Mathf.CeilToInt(_enemyHealth.MaxHealth)} HP\n[{bar}]";
+        if (label == _lastEnemyHealthLabel) return;
+
+        _lastEnemyHealthLabel = label;
+        _tmp.text = label;
+    }
 }

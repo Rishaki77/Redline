@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 9989ab5336204a94fabd550622d978f2
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Adaptive Performance/AdaptivePerformanceGeneralSettings.asset
+  uploadId: 950778

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e262fc2db0cd7ad4f9942a046092c758
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 7400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Animations/Guns/General/aim/aim_Pistol.anim
+  uploadId: 950778

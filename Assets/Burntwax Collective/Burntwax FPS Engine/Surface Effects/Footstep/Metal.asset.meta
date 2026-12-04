@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 41c6ec965eeee63418a6145738b2cd64
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Surface Effects/Footstep/Metal.asset
+  uploadId: 950778

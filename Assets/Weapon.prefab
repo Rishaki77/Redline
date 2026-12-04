@@ -370,6 +370,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3499463868678988917}
   - component: {fileID: 1754329565279862042}
+  - component: {fileID: 3849551054649503044}
   m_Layer: 0
   m_Name: Weapon
   m_TagString: Untagged
@@ -414,6 +415,7 @@ MonoBehaviour:
   reloadTime: 1.8
   magazineSize: 30
   maxReserveAmmo: 180
+  sharedWeaponSettings: {fileID: 11400000, guid: fcd71d62ec96bce4e9fadfcb400175cd, type: 2}
   baseSpread: 0.01
   sprintSpreadMulti: 2.5
   recoilX: -1.4
@@ -436,15 +438,114 @@ MonoBehaviour:
   playerCamera: {fileID: 0}
   muzzlePoint: {fileID: 692969665883399392}
   muzzleFlashFX: {fileID: 0}
-  bulletHolePrefab: {fileID: 6098279930656379725, guid: 8dab7e1cc3d10c443b5b1c5fca5ea640, type: 3}
+  bulletHolePrefab: {fileID: 6098279930656379725, guid: 8dab7e1cc3d10c443b5b1c5fca5ea640,
+    type: 3}
   weaponAnimator: {fileID: 0}
-  audioSource: {fileID: 0}
-  fireClip: {fileID: 0}
-  reloadClip: {fileID: 0}
+  audioSource: {fileID: 3849551054649503044}
+  fireClip: {fileID: 8300000, guid: 7a1788b10a259394b9019d21bef463ae, type: 3}
+  reloadClip: {fileID: 8300000, guid: d80439cbec359c2429722491566cc218, type: 3}
   emptyClip: {fileID: 0}
-  drawClip: {fileID: 0}
+  drawClip: {fileID: 8300000, guid: 43c1734fa36d1674caeee38cab0f249e, type: 3}
   bulletHoleLifetime: 10
-  inputActions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110, type: 3}
+  inputActions: {fileID: -944628639613478452, guid: 289c1b55c9541489481df5cc06664110,
+    type: 3}
+--- !u!82 &3849551054649503044
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2257318870985691184}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 0}
+  m_Resource: {fileID: 0}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
 --- !u!1 &2403150339942123689
 GameObject:
   m_ObjectHideFlags: 0
@@ -951,6 +1052,7 @@ PrefabInstance:
   m_SourcePrefab: {fileID: 100100000, guid: b955daae02e019d45a8fb68cfd843784, type: 3}
 --- !u!4 &658411470406304960 stripped
 Transform:
-  m_CorrespondingSourceObject: {fileID: 447148, guid: b955daae02e019d45a8fb68cfd843784, type: 3}
+  m_CorrespondingSourceObject: {fileID: 447148, guid: b955daae02e019d45a8fb68cfd843784,
+    type: 3}
   m_PrefabInstance: {fileID: 658411470406194796}
   m_PrefabAsset: {fileID: 0}

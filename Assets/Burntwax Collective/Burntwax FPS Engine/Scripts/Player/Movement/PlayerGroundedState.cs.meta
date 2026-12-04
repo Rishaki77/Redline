@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 904a3d21e66edf541ba28a121a748f86
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Scripts/Player/Movement/PlayerGroundedState.cs
+  uploadId: 950778

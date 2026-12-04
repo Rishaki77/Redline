@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: b84c644a8689c024485be2ae72277d12
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Surface Effects/Footstep/Wall.asset
+  uploadId: 950778

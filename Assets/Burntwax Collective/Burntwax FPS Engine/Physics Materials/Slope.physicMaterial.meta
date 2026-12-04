@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a7d36cc2eea00714a81801ea097cbd26
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 13400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Physics Materials/Slope.physicMaterial
+  uploadId: 950778

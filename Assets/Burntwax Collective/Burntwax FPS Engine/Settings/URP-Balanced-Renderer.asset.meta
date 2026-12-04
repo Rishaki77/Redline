@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: e07943a42dff3f64584b53bb28660e5e
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Settings/URP-Balanced-Renderer.asset
+  uploadId: 950778

@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 1f056903eb75cee4591fce095534ce2e
+timeCreated: 1432360643
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Art/Shaders/WFX_S AlphaBlend
+    NoSoftParticles.shader
+  uploadId: 950778

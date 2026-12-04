@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: eebc5cbd25bad6f4c8919f5a8688e26b
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 11400000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Guns/Shoot/Revolver Shoot
+    Config.asset
+  uploadId: 950778

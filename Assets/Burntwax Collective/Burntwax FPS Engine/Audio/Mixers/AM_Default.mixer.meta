@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 3fcdb23bde063e94fa0b60ccf87604d6
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 24100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Audio/Mixers/AM_Default.mixer
+  uploadId: 950778

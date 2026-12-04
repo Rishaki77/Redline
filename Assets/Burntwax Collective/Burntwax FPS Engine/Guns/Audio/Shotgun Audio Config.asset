@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 059fd3bb396532c4a8283f871f5b3ea8, type: 3}
+  m_Name: Shotgun Audio Config
+  m_EditorClassIdentifier: 
+  volume: 1
+  fireClips:
+  - {fileID: 8300000, guid: a42a25bfe713e63498febabb408fceea, type: 3}
+  - {fileID: 8300000, guid: b322a4e6a9f59b04a82a3336dde02871, type: 3}
+  - {fileID: 8300000, guid: ae2d2db46850b7c47ab85240cdc448f9, type: 3}
+  emptyClip: {fileID: 0}
+  reloadClips:
+  - {fileID: 8300000, guid: 0131125a5e370054d8c35f9d76872305, type: 3}
+  - {fileID: 8300000, guid: b36593ecec3d81d4a959516b91c8f25e, type: 3}
+  - {fileID: 8300000, guid: d99d971ec0a16cb40a74f53191fb704b, type: 3}
+  - {fileID: 8300000, guid: 1e33cfc113bf1b945b17141369ca7953, type: 3}
+  - {fileID: 8300000, guid: a9ba81f40042d9a459cc55ed3001caa1, type: 3}
+  lastBulletClip: {fileID: 8300000, guid: ae2d2db46850b7c47ab85240cdc448f9, type: 3}
+  aimClips:
+  - {fileID: 8300000, guid: 45c44be430237414b8194dd84cfad1d9, type: 3}
+  - {fileID: 8300000, guid: 6032f093d2a47ee4982fa573f7a8257a, type: 3}
+  equipClips:
+  - {fileID: 8300000, guid: 22eeebf8ebfe4fe41b78c2508d1f8ea8, type: 3}
+  - {fileID: 8300000, guid: 31297ebcdacc8f04eac0b21df172502c, type: 3}
+  tailVolume: 0.55
+  tailDelay: 0.12
+  tailClips:
+  - {fileID: 8300000, guid: 5efe7e8da212005439ca38f9d1208e4d, type: 3}
+  - {fileID: 8300000, guid: 0f3516a8b2677cd46a4e35d0cabce703, type: 3}

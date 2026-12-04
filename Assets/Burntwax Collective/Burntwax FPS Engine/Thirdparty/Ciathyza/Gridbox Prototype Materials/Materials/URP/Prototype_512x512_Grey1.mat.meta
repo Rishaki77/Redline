@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: dfc08c90188302847afb04f628582097
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Thirdparty/Ciathyza/Gridbox
+    Prototype Materials/Materials/URP/Prototype_512x512_Grey1.mat
+  uploadId: 950778

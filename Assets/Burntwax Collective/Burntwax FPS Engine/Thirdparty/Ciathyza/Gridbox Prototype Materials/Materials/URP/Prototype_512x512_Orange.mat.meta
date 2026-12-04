@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: d1a5903867c8f0a4a8a94c3fe36dad11
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 352464
+  packageName: Burntwax FPS Engine
+  packageVersion: 1.0.2
+  assetPath: Assets/Burntwax Collective/Burntwax FPS Engine/Thirdparty/Ciathyza/Gridbox
+    Prototype Materials/Materials/URP/Prototype_512x512_Orange.mat
+  uploadId: 950778
